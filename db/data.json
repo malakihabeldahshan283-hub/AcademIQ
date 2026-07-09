@@ -1,0 +1,706 @@
+{
+  "users": [
+    {
+      "id": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "name": "malika ihab",
+      "email": "malakeldahshan283@gmail.com",
+      "password": "$2a$10$OKYhFgINbtz5FPUF/GoVKOqtaQHY3ZetjHDR0RuVirOuVGHfIoiIO",
+      "xp": 600,
+      "createdAt": "2026-06-05T20:21:48.725Z"
+    }
+  ],
+  "files": [
+    {
+      "id": "7cf38a54-3af4-4157-b88e-a4ae2e6ccace",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 3 LCD (Liquid Crystal Display).pdf",
+      "storedName": "f0d86805-b1bd-4779-b96b-5adbc2f6fbe9.pdf",
+      "size": 1170197,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 3 : LCD(Liquid Crystal Display)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of screens are used in (IoT) systems?\nThere many types of screen the main 3 types is:\n1 - LCD (Liquid Crystal Display). 2- OLED (Organic LED). 3- TFT Touch Screens.\n2Internet of thingsEng . Mohamed Amar\n\nWe will work with a LCD 16X2 monitor equipped with an \nI2C module.\nNote there two color of this type : GREEN , BLUE \n3Internet of thingsEng . Mohamed Amar\n\nWhat is the i2c ?\nThe abbreviation stands for Inter-Integrated Circuit. It was invented by Philips to \nsolve the problem of cluttered wiring. Instead of needing 8 or 10 w3. The Two Magic \nWires\nI2C relies on two bus paths:\nSDA (Serial Data): This is the path through which the data (commands or text to be \ndisplayed on the screen) travels.\nSCL (Serial Clock): It's a wire that sends regular pulses to synchronize the speed \nbetween the two devices, ensuring the screen doesn't read data faster or slower \nthan the ESP32.ires to send data to a monitor, we use only two.\nEng . Mohamed AmarInternet of things4\n\nHow can I find it in an ESP or Arduino?\nLook in the ESP or Arduino pins for the two pins that support the I2C \nprotocol.\nAlways you will find it in     For Arduino UNO in A4 , A5 pins\nGPIO 21 , 22  for ESP32 \nEng . Mohamed AmarInternet of things5\n\nLCD16X2 with ESP32 Diagram\nEng . Mohamed AmarInternet of things6\n\nHow to set the LCD screen address\nEng . Mohamed AmarInternet of things7\nWhen you short a solder jumper, you pull that address input LOW. If you \nwere to short all three jumpers, the address would change to 0x20. So the \nrange of possible addresses goes from 0x20 to 0x27.\nYou can set different I2C addresses according to this table:\n\n1 - Installing LiquidCrystal I2C library\n8Internet of thingsEng . Mohamed Amar\n1- Type “liquidcrystal” in the search box to filter your results.\n2- Look for the “LiquidCrystal I2C library” \n library created byFrank de Brabander.\n3- Click theInstallbutton to add it to your Arduino IDE.\n\n2 – Finding the lcd address\n9Internet of thingsEng . Mohamed Amar\n\n3 - Basic Example Code – Hello World!\n10Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n11Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using Different LCDs in real iot \napplication\n12Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-05T20:22:12.212Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\f0d86805-b1bd-4779-b96b-5adbc2f6fbe9.pdf"
+    },
+    {
+      "id": "39288677-2609-4df6-94f1-7228775c58cd",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 6 IR Sensor.pdf",
+      "storedName": "42fecf35-240e-4664-9407-b397128d7707.pdf",
+      "size": 1070599,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 6 :IR Sensor (Infrared Sensor)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of IR Sensors\n2Internet of thingsEng . Mohamed Amar\nBreak Beam IR Sensor\nReflective IR Sensor\n\nWhat is the IR Sensor\n3Internet of thingsEng . Mohamed Amar\n•An IR (Infrared) sensor works by using infrared light to detect \nobjects, distance, or motion.\nMain Components\n1. IR LED (Transmitter)\n Sends out infrared light.\n2. Phototransistor (Receiver)\n Detects reflected infrared light.\n____________________________________\n\nWhat is the IR Sensor\n4Internet of thingsEng . Mohamed Amar\nElectric Parameter :\nOperating Voltage  |3.3V – 5V\nCurrent Consumption |~20mA\nDetection Range  |2cm to 30cm (adjustable via potentiometer)\nDetection Angle  |35°\nOutput Type  |Digital \n(High when no obstacle, Low when obstacle detected)\n\nHow It Works (Step by Step)\n5Internet of thingsEng . Mohamed Amar\n1. Emission\nThe IR LED emits infrared light continuously.\n2. Reflection\nIf no object       → light goes away (no reflection). \nIf object exists → light reflects back. \n3. Detection\nThe receiver detects the reflected IR light.\n4. Output Signal\nReflection detected → HIGH / LOW signal (object detected) \nNo reflection    → opposite signal (no object)\n\nIR Sensor with ESP32 Diagram\n6Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Basic Code\n7Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n8Internet of thingsEng . Mohamed Amar\n\nThe project determines the direction of movement using the order in which the sensors are activated, \nand based on that, it counts the number of people entering and exiting.\n9Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Advance Code\n10Internet of thingsEng . Mohamed Amar\n\nThanks \n11Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-05T20:40:33.080Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\42fecf35-240e-4664-9407-b397128d7707.pdf"
+    },
+    {
+      "id": "3afa3c9a-b31d-41be-bbfb-2d1665483fda",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 5 Ultrasonic Sensor.pdf",
+      "storedName": "c006086f-06a4-4e8a-9624-5cdb3d85e565.pdf",
+      "size": 895210,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 5 :Ultrasonic Sensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nUltrasonic Sensors Types\n2Internet of thingsEng . Mohamed Amar\nHC-SR04\nParallax PINGJSN-SR04T\n\nUltrasonic Sensors Comparison Table\n3Internet of thingsEng . Mohamed Amar\nFeatureHC-SR04JSN-SR04TParallax PING))) Sensor\nRange2 – 400 cm20 – 600 cm3 – 300 cm\nWater Resistance\n No Yes No\nAccuracyGoodModerateHigh\nNumber of Pins4 (Trig + Echo)4 (Trig + Echo)3 (Single Signal Pin)\nEase of UseVery EasyEasyEasier\nCost \nLowMediumRelatively High\nBest Use CaseEducational projectsOutdoor environmentsProfessional applications\n\nUltrasonic Sensor (HC-SR04)\nThe HC-SR04 Ultrasonic Sensor is one of the most popular sensors used for \ndistance measurement in IoT and Arduino projects.\n•It uses ultrasound waves to measure the distance between itself and an object.\n•How It Works:\n❑Emitting a sound wave.\n❑Receiving the wave after it reflects off the object.\nBasic equation:\nDistance = \nTime × Speed of Sound\n2\nSpeed of sound ≈ 343 m/s.\nWe divide by 2 because the wave travels both ways.\n4Internet of thingsEng . Mohamed Amar\n\nUltrasonic Sensor (HC-SR04)\n•Electric Parameter \n•Working Voltage |DC 5 V \n•Working Current |15mA \n•Working Frequency |40kHz \n•Max Range  |4m \n•Min Range  |2cm \n•MeasuringAngle|15 degree \n5Internet of thingsEng . Mohamed Amar\n\nUltrasonic Sensor (HC-SR04)\n•Working Steps:\n•A 10μs pulse is followed on the trigger.\n•The sensor emits an ultrasonic wave.\n•When it hits an object, it returns.\n•The pin echo is HIGH for the duration of the trip.\n•We calculate the distance from the time.\n6Internet of thingsEng . Mohamed Amar\n\nUltrasonic HC-SR04 with ESP32 Diagram\n7Internet of thingsEng . Mohamed Amar\n\nUltrasonic HC-SR04 with ESP32 Code\n8Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n9Internet of thingsEng . Mohamed Amar\n\nThanks \n10Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-05T21:15:12.168Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\c006086f-06a4-4e8a-9624-5cdb3d85e565.pdf"
+    },
+    {
+      "id": "ba407d8b-9bf8-43ee-8fdb-a2ab67c4ce71",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "4689cce0-267a-4a47-9ac4-be0af7519b55.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-05T23:11:43.942Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\4689cce0-267a-4a47-9ac4-be0af7519b55.pdf"
+    },
+    {
+      "id": "2d5aaa4f-998a-4901-90cb-876141ff1681",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "22c72db3-7ed4-49e0-9b92-3693d0836bc2.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T05:45:03.098Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\22c72db3-7ed4-49e0-9b92-3693d0836bc2.pdf"
+    },
+    {
+      "id": "91d43345-54fe-4c08-b798-87de98756931",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "bdfc99a9-2da8-475f-bb06-f768c6785928.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T05:45:45.224Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\bdfc99a9-2da8-475f-bb06-f768c6785928.pdf"
+    },
+    {
+      "id": "44abb251-34af-4d89-8949-f7b7f8dfe346",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "69d255bc-be9b-44ba-a3fe-77b6d4ed2474.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T05:48:03.436Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\69d255bc-be9b-44ba-a3fe-77b6d4ed2474.pdf"
+    },
+    {
+      "id": "d506cf75-f308-48c2-876f-38244cb19623",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "ff6ad17c-e734-41ff-859f-4cbb65500dc7.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T05:59:31.300Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\ff6ad17c-e734-41ff-859f-4cbb65500dc7.pdf"
+    },
+    {
+      "id": "479871e8-aade-48ce-bc6b-19e9c81b9f0d",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 3 LCD (Liquid Crystal Display).pdf",
+      "storedName": "c3316242-5855-4816-97d2-128abee7b293.pdf",
+      "size": 1170197,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 3 : LCD(Liquid Crystal Display)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of screens are used in (IoT) systems?\nThere many types of screen the main 3 types is:\n1 - LCD (Liquid Crystal Display). 2- OLED (Organic LED). 3- TFT Touch Screens.\n2Internet of thingsEng . Mohamed Amar\n\nWe will work with a LCD 16X2 monitor equipped with an \nI2C module.\nNote there two color of this type : GREEN , BLUE \n3Internet of thingsEng . Mohamed Amar\n\nWhat is the i2c ?\nThe abbreviation stands for Inter-Integrated Circuit. It was invented by Philips to \nsolve the problem of cluttered wiring. Instead of needing 8 or 10 w3. The Two Magic \nWires\nI2C relies on two bus paths:\nSDA (Serial Data): This is the path through which the data (commands or text to be \ndisplayed on the screen) travels.\nSCL (Serial Clock): It's a wire that sends regular pulses to synchronize the speed \nbetween the two devices, ensuring the screen doesn't read data faster or slower \nthan the ESP32.ires to send data to a monitor, we use only two.\nEng . Mohamed AmarInternet of things4\n\nHow can I find it in an ESP or Arduino?\nLook in the ESP or Arduino pins for the two pins that support the I2C \nprotocol.\nAlways you will find it in     For Arduino UNO in A4 , A5 pins\nGPIO 21 , 22  for ESP32 \nEng . Mohamed AmarInternet of things5\n\nLCD16X2 with ESP32 Diagram\nEng . Mohamed AmarInternet of things6\n\nHow to set the LCD screen address\nEng . Mohamed AmarInternet of things7\nWhen you short a solder jumper, you pull that address input LOW. If you \nwere to short all three jumpers, the address would change to 0x20. So the \nrange of possible addresses goes from 0x20 to 0x27.\nYou can set different I2C addresses according to this table:\n\n1 - Installing LiquidCrystal I2C library\n8Internet of thingsEng . Mohamed Amar\n1- Type “liquidcrystal” in the search box to filter your results.\n2- Look for the “LiquidCrystal I2C library” \n library created byFrank de Brabander.\n3- Click theInstallbutton to add it to your Arduino IDE.\n\n2 – Finding the lcd address\n9Internet of thingsEng . Mohamed Amar\n\n3 - Basic Example Code – Hello World!\n10Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n11Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using Different LCDs in real iot \napplication\n12Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T06:00:55.065Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\c3316242-5855-4816-97d2-128abee7b293.pdf"
+    },
+    {
+      "id": "5c32359b-64fe-46ea-8fb2-2e01c17b0950",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 3 LCD (Liquid Crystal Display).pdf",
+      "storedName": "06970fb4-124a-4ede-a523-07214a939325.pdf",
+      "size": 1170197,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 3 : LCD(Liquid Crystal Display)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of screens are used in (IoT) systems?\nThere many types of screen the main 3 types is:\n1 - LCD (Liquid Crystal Display). 2- OLED (Organic LED). 3- TFT Touch Screens.\n2Internet of thingsEng . Mohamed Amar\n\nWe will work with a LCD 16X2 monitor equipped with an \nI2C module.\nNote there two color of this type : GREEN , BLUE \n3Internet of thingsEng . Mohamed Amar\n\nWhat is the i2c ?\nThe abbreviation stands for Inter-Integrated Circuit. It was invented by Philips to \nsolve the problem of cluttered wiring. Instead of needing 8 or 10 w3. The Two Magic \nWires\nI2C relies on two bus paths:\nSDA (Serial Data): This is the path through which the data (commands or text to be \ndisplayed on the screen) travels.\nSCL (Serial Clock): It's a wire that sends regular pulses to synchronize the speed \nbetween the two devices, ensuring the screen doesn't read data faster or slower \nthan the ESP32.ires to send data to a monitor, we use only two.\nEng . Mohamed AmarInternet of things4\n\nHow can I find it in an ESP or Arduino?\nLook in the ESP or Arduino pins for the two pins that support the I2C \nprotocol.\nAlways you will find it in     For Arduino UNO in A4 , A5 pins\nGPIO 21 , 22  for ESP32 \nEng . Mohamed AmarInternet of things5\n\nLCD16X2 with ESP32 Diagram\nEng . Mohamed AmarInternet of things6\n\nHow to set the LCD screen address\nEng . Mohamed AmarInternet of things7\nWhen you short a solder jumper, you pull that address input LOW. If you \nwere to short all three jumpers, the address would change to 0x20. So the \nrange of possible addresses goes from 0x20 to 0x27.\nYou can set different I2C addresses according to this table:\n\n1 - Installing LiquidCrystal I2C library\n8Internet of thingsEng . Mohamed Amar\n1- Type “liquidcrystal” in the search box to filter your results.\n2- Look for the “LiquidCrystal I2C library” \n library created byFrank de Brabander.\n3- Click theInstallbutton to add it to your Arduino IDE.\n\n2 – Finding the lcd address\n9Internet of thingsEng . Mohamed Amar\n\n3 - Basic Example Code – Hello World!\n10Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n11Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using Different LCDs in real iot \napplication\n12Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T06:05:21.805Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\06970fb4-124a-4ede-a523-07214a939325.pdf"
+    },
+    {
+      "id": "297bed63-3bd2-485d-bd5b-3b82bab454cb",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 3 LCD (Liquid Crystal Display).pdf",
+      "storedName": "4b9abf43-bfba-469c-96e4-bb9aef001637.pdf",
+      "size": 1170197,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 3 : LCD(Liquid Crystal Display)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of screens are used in (IoT) systems?\nThere many types of screen the main 3 types is:\n1 - LCD (Liquid Crystal Display). 2- OLED (Organic LED). 3- TFT Touch Screens.\n2Internet of thingsEng . Mohamed Amar\n\nWe will work with a LCD 16X2 monitor equipped with an \nI2C module.\nNote there two color of this type : GREEN , BLUE \n3Internet of thingsEng . Mohamed Amar\n\nWhat is the i2c ?\nThe abbreviation stands for Inter-Integrated Circuit. It was invented by Philips to \nsolve the problem of cluttered wiring. Instead of needing 8 or 10 w3. The Two Magic \nWires\nI2C relies on two bus paths:\nSDA (Serial Data): This is the path through which the data (commands or text to be \ndisplayed on the screen) travels.\nSCL (Serial Clock): It's a wire that sends regular pulses to synchronize the speed \nbetween the two devices, ensuring the screen doesn't read data faster or slower \nthan the ESP32.ires to send data to a monitor, we use only two.\nEng . Mohamed AmarInternet of things4\n\nHow can I find it in an ESP or Arduino?\nLook in the ESP or Arduino pins for the two pins that support the I2C \nprotocol.\nAlways you will find it in     For Arduino UNO in A4 , A5 pins\nGPIO 21 , 22  for ESP32 \nEng . Mohamed AmarInternet of things5\n\nLCD16X2 with ESP32 Diagram\nEng . Mohamed AmarInternet of things6\n\nHow to set the LCD screen address\nEng . Mohamed AmarInternet of things7\nWhen you short a solder jumper, you pull that address input LOW. If you \nwere to short all three jumpers, the address would change to 0x20. So the \nrange of possible addresses goes from 0x20 to 0x27.\nYou can set different I2C addresses according to this table:\n\n1 - Installing LiquidCrystal I2C library\n8Internet of thingsEng . Mohamed Amar\n1- Type “liquidcrystal” in the search box to filter your results.\n2- Look for the “LiquidCrystal I2C library” \n library created byFrank de Brabander.\n3- Click theInstallbutton to add it to your Arduino IDE.\n\n2 – Finding the lcd address\n9Internet of thingsEng . Mohamed Amar\n\n3 - Basic Example Code – Hello World!\n10Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n11Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using Different LCDs in real iot \napplication\n12Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T06:05:54.081Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\4b9abf43-bfba-469c-96e4-bb9aef001637.pdf"
+    },
+    {
+      "id": "42a734c1-c643-454a-b6a0-154faa6046c2",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 3 LCD (Liquid Crystal Display).pdf",
+      "storedName": "8b983cdf-5b7e-4cd8-b678-5d08d1bb7c87.pdf",
+      "size": 1170197,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 3 : LCD(Liquid Crystal Display)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of screens are used in (IoT) systems?\nThere many types of screen the main 3 types is:\n1 - LCD (Liquid Crystal Display). 2- OLED (Organic LED). 3- TFT Touch Screens.\n2Internet of thingsEng . Mohamed Amar\n\nWe will work with a LCD 16X2 monitor equipped with an \nI2C module.\nNote there two color of this type : GREEN , BLUE \n3Internet of thingsEng . Mohamed Amar\n\nWhat is the i2c ?\nThe abbreviation stands for Inter-Integrated Circuit. It was invented by Philips to \nsolve the problem of cluttered wiring. Instead of needing 8 or 10 w3. The Two Magic \nWires\nI2C relies on two bus paths:\nSDA (Serial Data): This is the path through which the data (commands or text to be \ndisplayed on the screen) travels.\nSCL (Serial Clock): It's a wire that sends regular pulses to synchronize the speed \nbetween the two devices, ensuring the screen doesn't read data faster or slower \nthan the ESP32.ires to send data to a monitor, we use only two.\nEng . Mohamed AmarInternet of things4\n\nHow can I find it in an ESP or Arduino?\nLook in the ESP or Arduino pins for the two pins that support the I2C \nprotocol.\nAlways you will find it in     For Arduino UNO in A4 , A5 pins\nGPIO 21 , 22  for ESP32 \nEng . Mohamed AmarInternet of things5\n\nLCD16X2 with ESP32 Diagram\nEng . Mohamed AmarInternet of things6\n\nHow to set the LCD screen address\nEng . Mohamed AmarInternet of things7\nWhen you short a solder jumper, you pull that address input LOW. If you \nwere to short all three jumpers, the address would change to 0x20. So the \nrange of possible addresses goes from 0x20 to 0x27.\nYou can set different I2C addresses according to this table:\n\n1 - Installing LiquidCrystal I2C library\n8Internet of thingsEng . Mohamed Amar\n1- Type “liquidcrystal” in the search box to filter your results.\n2- Look for the “LiquidCrystal I2C library” \n library created byFrank de Brabander.\n3- Click theInstallbutton to add it to your Arduino IDE.\n\n2 – Finding the lcd address\n9Internet of thingsEng . Mohamed Amar\n\n3 - Basic Example Code – Hello World!\n10Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n11Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using Different LCDs in real iot \napplication\n12Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-06T06:31:42.054Z",
+      "path": "D:\\AcademIQ Project\\academiq-v6-fixed\\academiq-flat\\uploads\\8b983cdf-5b7e-4cd8-b678-5d08d1bb7c87.pdf"
+    },
+    {
+      "id": "a910ab08-24e2-4f71-bd12-13910f7c7b8e",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 6 IR Sensor.pdf",
+      "storedName": "856f0b78-65be-4b9f-a648-03a7ad61ea50.pdf",
+      "size": 1070599,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 6 :IR Sensor (Infrared Sensor)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of IR Sensors\n2Internet of thingsEng . Mohamed Amar\nBreak Beam IR Sensor\nReflective IR Sensor\n\nWhat is the IR Sensor\n3Internet of thingsEng . Mohamed Amar\n•An IR (Infrared) sensor works by using infrared light to detect \nobjects, distance, or motion.\nMain Components\n1. IR LED (Transmitter)\n Sends out infrared light.\n2. Phototransistor (Receiver)\n Detects reflected infrared light.\n____________________________________\n\nWhat is the IR Sensor\n4Internet of thingsEng . Mohamed Amar\nElectric Parameter :\nOperating Voltage  |3.3V – 5V\nCurrent Consumption |~20mA\nDetection Range  |2cm to 30cm (adjustable via potentiometer)\nDetection Angle  |35°\nOutput Type  |Digital \n(High when no obstacle, Low when obstacle detected)\n\nHow It Works (Step by Step)\n5Internet of thingsEng . Mohamed Amar\n1. Emission\nThe IR LED emits infrared light continuously.\n2. Reflection\nIf no object       → light goes away (no reflection). \nIf object exists → light reflects back. \n3. Detection\nThe receiver detects the reflected IR light.\n4. Output Signal\nReflection detected → HIGH / LOW signal (object detected) \nNo reflection    → opposite signal (no object)\n\nIR Sensor with ESP32 Diagram\n6Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Basic Code\n7Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n8Internet of thingsEng . Mohamed Amar\n\nThe project determines the direction of movement using the order in which the sensors are activated, \nand based on that, it counts the number of people entering and exiting.\n9Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Advance Code\n10Internet of thingsEng . Mohamed Amar\n\nThanks \n11Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T18:48:17.602Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\856f0b78-65be-4b9f-a648-03a7ad61ea50.pdf"
+    },
+    {
+      "id": "3a4b40b4-251e-47cd-88aa-d31798eacd6a",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "22847527-7b7c-47e7-9fc7-2a1eac6ecc6a.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T18:50:57.585Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\22847527-7b7c-47e7-9fc7-2a1eac6ecc6a.pdf"
+    },
+    {
+      "id": "0d542f92-54e9-4508-8508-ff073d792638",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "a308a839-981c-4336-9929-c16d944d20c0.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T18:54:58.540Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\a308a839-981c-4336-9929-c16d944d20c0.pdf"
+    },
+    {
+      "id": "ed0b0e60-d3c3-4de4-acae-4d92d4fd5dd2",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "8c825283-9e1e-4834-aa52-c5fab65cf24c.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T18:59:00.109Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\8c825283-9e1e-4834-aa52-c5fab65cf24c.pdf"
+    },
+    {
+      "id": "5b47f90d-bebd-4945-9012-c5a623bd5e5e",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "6f336b7e-516f-486f-ab6a-6122438d568d.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T19:03:52.165Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\6f336b7e-516f-486f-ab6a-6122438d568d.pdf"
+    },
+    {
+      "id": "d67372a1-6c27-4a0e-acb5-df6cce28b9ff",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 4 Servo Motors.pdf",
+      "storedName": "5e34bf7c-0766-4d04-97d5-25c99d990fdc.pdf",
+      "size": 747181,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 4 :Servo Motors\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of Servo are used in (IoT) systems?\nIn IoT systems, servo motors are commonly used for precise position control \n(like opening doors, moving cameras, controlling robotic arms, etc.)\nThere are several types of servo motors you’ll encounter:\n1.Positional Rotation Servo (Standard Servo):\n•Most common in IoT projects.\n•Rotates between 0° to 180°.\n•Controlled using : PWM (Pulse Width Modulation) signal.\n•Example uses: \n1.Smart door locks    2. Robotic arms 3. Camera angle control \n Example: SG90 servo\n Note : SG90 ➔ has Torque : 1.8kg\n 0.1sec/60°\n2Internet of thingsEng . Mohamed Amar\n\nTypes of Servo are used in (IoT) systems?\n2. Continuous Rotation Servo:\n•Rotates 360° continuously (like a DC motor)\n•Controlled using  : Speed , Direction \n•Example uses:\n•Robot wheels\n•Conveyor systems\n•Smart moving platforms\n•Example: SG90 servo 360° \n3Internet of thingsEng . Mohamed Amar\n\nTypes of Servo are used in (IoT) systems?\n3. Linear Servo\n•Moves in a straight line (linear motion) instead of rotation.\n•Converts rotational motion → linear motion.\n•Example uses:\n•Smart locks\n•Automated drawers\n•Medical IoT devices\n4Internet of thingsEng . Mohamed Amar\n\nTypes of Servo are used in (IoT) systems?\n4. Micro Servo\n•Small size, lightweight\n•Low torque\n•Works great with boards like:\n•ESP32.\n•Arduino.\n•Used in:\n•Small Iot prototypes.\n•Wearable devices.\n5Internet of thingsEng . Mohamed Amar\n\nSummary Table\nTypeRotationControlCommon Use\nPositional0°–180°AngleDoors, arms\nContinuous360°Speed/DirectionRobots\nLinearLinearPositionLocks\nMicro0°–180°AngleSmall devices\nEng . Mohamed AmarQuick Python Revision6\n\nServo Motor SG90 with ESP32 Diagram\nEng . Mohamed AmarInternet of things7\n\nInstalling ESP32Servo Library and Basic Code.\n8Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n9Internet of thingsEng . Mohamed Amar\n\nThanks \n10Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T19:05:58.739Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\5e34bf7c-0766-4d04-97d5-25c99d990fdc.pdf"
+    },
+    {
+      "id": "7ac35198-695c-4c96-8ada-ef632c900bce",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 6 IR Sensor.pdf",
+      "storedName": "652866cc-5a7e-40cc-9ac1-fb9efd53abb7.pdf",
+      "size": 1070599,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 6 :IR Sensor (Infrared Sensor)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of IR Sensors\n2Internet of thingsEng . Mohamed Amar\nBreak Beam IR Sensor\nReflective IR Sensor\n\nWhat is the IR Sensor\n3Internet of thingsEng . Mohamed Amar\n•An IR (Infrared) sensor works by using infrared light to detect \nobjects, distance, or motion.\nMain Components\n1. IR LED (Transmitter)\n Sends out infrared light.\n2. Phototransistor (Receiver)\n Detects reflected infrared light.\n____________________________________\n\nWhat is the IR Sensor\n4Internet of thingsEng . Mohamed Amar\nElectric Parameter :\nOperating Voltage  |3.3V – 5V\nCurrent Consumption |~20mA\nDetection Range  |2cm to 30cm (adjustable via potentiometer)\nDetection Angle  |35°\nOutput Type  |Digital \n(High when no obstacle, Low when obstacle detected)\n\nHow It Works (Step by Step)\n5Internet of thingsEng . Mohamed Amar\n1. Emission\nThe IR LED emits infrared light continuously.\n2. Reflection\nIf no object       → light goes away (no reflection). \nIf object exists → light reflects back. \n3. Detection\nThe receiver detects the reflected IR light.\n4. Output Signal\nReflection detected → HIGH / LOW signal (object detected) \nNo reflection    → opposite signal (no object)\n\nIR Sensor with ESP32 Diagram\n6Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Basic Code\n7Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n8Internet of thingsEng . Mohamed Amar\n\nThe project determines the direction of movement using the order in which the sensors are activated, \nand based on that, it counts the number of people entering and exiting.\n9Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Advance Code\n10Internet of thingsEng . Mohamed Amar\n\nThanks \n11Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T19:12:30.669Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\652866cc-5a7e-40cc-9ac1-fb9efd53abb7.pdf"
+    },
+    {
+      "id": "e2faa2ad-d5c6-4485-b672-84f0de5473ac",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 3 LCD (Liquid Crystal Display).pdf",
+      "storedName": "7648fb80-f66e-446b-ac38-3a6701b7eb34.pdf",
+      "size": 1170197,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 3 : LCD(Liquid Crystal Display)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of screens are used in (IoT) systems?\nThere many types of screen the main 3 types is:\n1 - LCD (Liquid Crystal Display). 2- OLED (Organic LED). 3- TFT Touch Screens.\n2Internet of thingsEng . Mohamed Amar\n\nWe will work with a LCD 16X2 monitor equipped with an \nI2C module.\nNote there two color of this type : GREEN , BLUE \n3Internet of thingsEng . Mohamed Amar\n\nWhat is the i2c ?\nThe abbreviation stands for Inter-Integrated Circuit. It was invented by Philips to \nsolve the problem of cluttered wiring. Instead of needing 8 or 10 w3. The Two Magic \nWires\nI2C relies on two bus paths:\nSDA (Serial Data): This is the path through which the data (commands or text to be \ndisplayed on the screen) travels.\nSCL (Serial Clock): It's a wire that sends regular pulses to synchronize the speed \nbetween the two devices, ensuring the screen doesn't read data faster or slower \nthan the ESP32.ires to send data to a monitor, we use only two.\nEng . Mohamed AmarInternet of things4\n\nHow can I find it in an ESP or Arduino?\nLook in the ESP or Arduino pins for the two pins that support the I2C \nprotocol.\nAlways you will find it in     For Arduino UNO in A4 , A5 pins\nGPIO 21 , 22  for ESP32 \nEng . Mohamed AmarInternet of things5\n\nLCD16X2 with ESP32 Diagram\nEng . Mohamed AmarInternet of things6\n\nHow to set the LCD screen address\nEng . Mohamed AmarInternet of things7\nWhen you short a solder jumper, you pull that address input LOW. If you \nwere to short all three jumpers, the address would change to 0x20. So the \nrange of possible addresses goes from 0x20 to 0x27.\nYou can set different I2C addresses according to this table:\n\n1 - Installing LiquidCrystal I2C library\n8Internet of thingsEng . Mohamed Amar\n1- Type “liquidcrystal” in the search box to filter your results.\n2- Look for the “LiquidCrystal I2C library” \n library created byFrank de Brabander.\n3- Click theInstallbutton to add it to your Arduino IDE.\n\n2 – Finding the lcd address\n9Internet of thingsEng . Mohamed Amar\n\n3 - Basic Example Code – Hello World!\n10Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n11Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using Different LCDs in real iot \napplication\n12Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-06-30T19:32:00.219Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\7648fb80-f66e-446b-ac38-3a6701b7eb34.pdf"
+    },
+    {
+      "id": "c1eff66c-e8a2-4237-8c1e-426d33e8083b",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 2 DHT Humidity and Temperature Sensor.pdf",
+      "storedName": "a663a75d-a1d8-4d82-a9e7-b3fe3b017671.pdf",
+      "size": 1057707,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 2 : Humidity and Temperature\nSensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nWhat is the DHT11 ? \nDHT11 :Temperature Humidity SensorBoard measures temperature \n(0–50°C) and humidity (20–80%) with digital output, \nideal for weather monitoring, IoT, automation.\n2Internet of thingsEng . Mohamed Amar\n\nThere is two type of DHT sensor\n3Internet of thingsEng . Mohamed Amar\nSensor\nFeatureDHT11DHT22\nTemperature Range\n(0 °C → 50 °C )  ±2°C (-40 °C → 80 °C )  ±0.5°C \nHumidity Range\n(20% → 80%) ±5%(0% → 100%) ±2%\nReading Speed2 s1 s\nPrice Cheap ~ 50 L.EExpensive ~ 190 L.E\nAccuracylowhigh\n\nDHT11 with ESP32 Diagram\n4Internet of thingsEng . Mohamed Amar\nNote: The VCC pin must be connected to the 5V pin\n located on the ESP board.\n\nInstalling DHT Library\n5Internet of thingsEng . Mohamed Amar\n•Before coding you should install DHT sensor library.\n1 – From Tools → Manage Libraries.\n2 – From library manager search ( DHT sensor Library by adafruit).\n\nProgramming DHT11 sensor with ESP32\n6Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n7Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using DHT sensors in real iot \napplication\n8Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-07-01T10:42:52.903Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\a663a75d-a1d8-4d82-a9e7-b3fe3b017671.pdf"
+    },
+    {
+      "id": "6a233abb-bc89-456a-b952-b11f0c61e3d3",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 3 LCD (Liquid Crystal Display).pdf",
+      "storedName": "9009e6df-333e-4e73-9451-392309f1e32d.pdf",
+      "size": 1170197,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 3 : LCD(Liquid Crystal Display)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of screens are used in (IoT) systems?\nThere many types of screen the main 3 types is:\n1 - LCD (Liquid Crystal Display). 2- OLED (Organic LED). 3- TFT Touch Screens.\n2Internet of thingsEng . Mohamed Amar\n\nWe will work with a LCD 16X2 monitor equipped with an \nI2C module.\nNote there two color of this type : GREEN , BLUE \n3Internet of thingsEng . Mohamed Amar\n\nWhat is the i2c ?\nThe abbreviation stands for Inter-Integrated Circuit. It was invented by Philips to \nsolve the problem of cluttered wiring. Instead of needing 8 or 10 w3. The Two Magic \nWires\nI2C relies on two bus paths:\nSDA (Serial Data): This is the path through which the data (commands or text to be \ndisplayed on the screen) travels.\nSCL (Serial Clock): It's a wire that sends regular pulses to synchronize the speed \nbetween the two devices, ensuring the screen doesn't read data faster or slower \nthan the ESP32.ires to send data to a monitor, we use only two.\nEng . Mohamed AmarInternet of things4\n\nHow can I find it in an ESP or Arduino?\nLook in the ESP or Arduino pins for the two pins that support the I2C \nprotocol.\nAlways you will find it in     For Arduino UNO in A4 , A5 pins\nGPIO 21 , 22  for ESP32 \nEng . Mohamed AmarInternet of things5\n\nLCD16X2 with ESP32 Diagram\nEng . Mohamed AmarInternet of things6\n\nHow to set the LCD screen address\nEng . Mohamed AmarInternet of things7\nWhen you short a solder jumper, you pull that address input LOW. If you \nwere to short all three jumpers, the address would change to 0x20. So the \nrange of possible addresses goes from 0x20 to 0x27.\nYou can set different I2C addresses according to this table:\n\n1 - Installing LiquidCrystal I2C library\n8Internet of thingsEng . Mohamed Amar\n1- Type “liquidcrystal” in the search box to filter your results.\n2- Look for the “LiquidCrystal I2C library” \n library created byFrank de Brabander.\n3- Click theInstallbutton to add it to your Arduino IDE.\n\n2 – Finding the lcd address\n9Internet of thingsEng . Mohamed Amar\n\n3 - Basic Example Code – Hello World!\n10Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n11Internet of thingsEng . Mohamed Amar\n\nDon’t stop here search about using Different LCDs in real iot \napplication\n12Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-07-01T11:22:02.669Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\9009e6df-333e-4e73-9451-392309f1e32d.pdf"
+    },
+    {
+      "id": "0d423f15-8fa2-4006-ad9c-215e4c4d3009",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 5 Ultrasonic Sensor.pdf",
+      "storedName": "67483c46-e166-43c9-a864-a81ed70cb071.pdf",
+      "size": 895210,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 5 :Ultrasonic Sensor\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nUltrasonic Sensors Types\n2Internet of thingsEng . Mohamed Amar\nHC-SR04\nParallax PINGJSN-SR04T\n\nUltrasonic Sensors Comparison Table\n3Internet of thingsEng . Mohamed Amar\nFeatureHC-SR04JSN-SR04TParallax PING))) Sensor\nRange2 – 400 cm20 – 600 cm3 – 300 cm\nWater Resistance\n No Yes No\nAccuracyGoodModerateHigh\nNumber of Pins4 (Trig + Echo)4 (Trig + Echo)3 (Single Signal Pin)\nEase of UseVery EasyEasyEasier\nCost \nLowMediumRelatively High\nBest Use CaseEducational projectsOutdoor environmentsProfessional applications\n\nUltrasonic Sensor (HC-SR04)\nThe HC-SR04 Ultrasonic Sensor is one of the most popular sensors used for \ndistance measurement in IoT and Arduino projects.\n•It uses ultrasound waves to measure the distance between itself and an object.\n•How It Works:\n❑Emitting a sound wave.\n❑Receiving the wave after it reflects off the object.\nBasic equation:\nDistance = \nTime × Speed of Sound\n2\nSpeed of sound ≈ 343 m/s.\nWe divide by 2 because the wave travels both ways.\n4Internet of thingsEng . Mohamed Amar\n\nUltrasonic Sensor (HC-SR04)\n•Electric Parameter \n•Working Voltage |DC 5 V \n•Working Current |15mA \n•Working Frequency |40kHz \n•Max Range  |4m \n•Min Range  |2cm \n•MeasuringAngle|15 degree \n5Internet of thingsEng . Mohamed Amar\n\nUltrasonic Sensor (HC-SR04)\n•Working Steps:\n•A 10μs pulse is followed on the trigger.\n•The sensor emits an ultrasonic wave.\n•When it hits an object, it returns.\n•The pin echo is HIGH for the duration of the trip.\n•We calculate the distance from the time.\n6Internet of thingsEng . Mohamed Amar\n\nUltrasonic HC-SR04 with ESP32 Diagram\n7Internet of thingsEng . Mohamed Amar\n\nUltrasonic HC-SR04 with ESP32 Code\n8Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n9Internet of thingsEng . Mohamed Amar\n\nThanks \n10Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-07-01T11:35:38.082Z",
+      "path": "D:\\AcademIQ Project\\academiq-openrouter\\academiq-flat\\uploads\\67483c46-e166-43c9-a864-a81ed70cb071.pdf"
+    },
+    {
+      "id": "ac79e70b-4916-4e20-b606-3ce88583b5e7",
+      "userId": "ae10e876-af07-4a06-b647-e288a14844c2",
+      "originalName": "Section 6 IR Sensor.pdf",
+      "storedName": "2bda5d4c-930e-4f66-a1f3-a0f0ec758c2c.pdf",
+      "size": 1070599,
+      "type": "PDF",
+      "extractedText": "\n\nInternet of things\nEng . Mohamed Amar\nSection 6 :IR Sensor (Infrared Sensor)\n1\nInternet of things\nEng . Mohamed Amar\nBy \n\nTypes of IR Sensors\n2Internet of thingsEng . Mohamed Amar\nBreak Beam IR Sensor\nReflective IR Sensor\n\nWhat is the IR Sensor\n3Internet of thingsEng . Mohamed Amar\n•An IR (Infrared) sensor works by using infrared light to detect \nobjects, distance, or motion.\nMain Components\n1. IR LED (Transmitter)\n Sends out infrared light.\n2. Phototransistor (Receiver)\n Detects reflected infrared light.\n____________________________________\n\nWhat is the IR Sensor\n4Internet of thingsEng . Mohamed Amar\nElectric Parameter :\nOperating Voltage  |3.3V – 5V\nCurrent Consumption |~20mA\nDetection Range  |2cm to 30cm (adjustable via potentiometer)\nDetection Angle  |35°\nOutput Type  |Digital \n(High when no obstacle, Low when obstacle detected)\n\nHow It Works (Step by Step)\n5Internet of thingsEng . Mohamed Amar\n1. Emission\nThe IR LED emits infrared light continuously.\n2. Reflection\nIf no object       → light goes away (no reflection). \nIf object exists → light reflects back. \n3. Detection\nThe receiver detects the reflected IR light.\n4. Output Signal\nReflection detected → HIGH / LOW signal (object detected) \nNo reflection    → opposite signal (no object)\n\nIR Sensor with ESP32 Diagram\n6Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Basic Code\n7Internet of thingsEng . Mohamed Amar\n\nLet’s Add Some thing to make Experiment more powerful  \n8Internet of thingsEng . Mohamed Amar\n\nThe project determines the direction of movement using the order in which the sensors are activated, \nand based on that, it counts the number of people entering and exiting.\n9Internet of thingsEng . Mohamed Amar\n\nIR Sensor with ESP32 Advance Code\n10Internet of thingsEng . Mohamed Amar\n\nThanks \n11Internet of thingsEng . Mohamed Amar",
+      "uploadedAt": "2026-07-01T12:27:56.454Z",
+      "path": "D:\\AcademIQ Project\\academiq-\\academiq-flat\\uploads\\2bda5d4c-930e-4f66-a1f3-a0f0ec758c2c.pdf"
+    }
+  ],
+  "flashcards": {
+    "ae10e876-af07-4a06-b647-e288a14844c2": [
+      {
+        "id": "5867cdc9-f1e1-41e6-a778-2a97ab3e7680",
+        "question": "What is the main topic of this material?",
+        "answer": "The material covers key academic concepts and their applications in the field of study.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-05T20:53:04.241Z"
+      },
+      {
+        "id": "175233b5-ed31-418f-afc5-1ad61ebd4b20",
+        "question": "Why is understanding fundamentals important?",
+        "answer": "Fundamentals provide the foundation for advanced learning and problem-solving.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-05T20:53:04.241Z"
+      },
+      {
+        "id": "6d0a5532-bce7-454b-96e3-803d6fc77322",
+        "question": "What study technique improves retention?",
+        "answer": "Spaced repetition, active recall, and connecting new knowledge to existing knowledge.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-05T20:53:04.241Z"
+      },
+      {
+        "id": "eed817e0-5fcb-4477-a602-af2f45459349",
+        "question": "How should you approach complex topics?",
+        "answer": "Break them into smaller parts, understand each component, then combine them for full comprehension.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-05T20:53:04.241Z"
+      },
+      {
+        "id": "55a6f50d-4870-4471-906b-9c954414b6ce",
+        "question": "What are the four main types of servo motors used in IoT systems?",
+        "answer": "The four main types are: 1) Positional Rotation Servo (Standard Servo), 2) Continuous Rotation Servo, 3) Linear Servo, and 4) Micro Servo.",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.558Z"
+      },
+      {
+        "id": "a6eafa9a-9b13-463f-93b7-70ea04d6881f",
+        "question": "What is the rotation range and control method of a Positional Rotation Servo (Standard Servo)?",
+        "answer": "Rotation range: 0° to 180°. Control method: PWM (Pulse Width Modulation) signal.",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.558Z"
+      },
+      {
+        "id": "e057dee7-6a5c-4d88-a2f5-c41e23d2d4da",
+        "question": "What are the key specifications of the SG90 servo motor?",
+        "answer": "Torque: 1.8kg, Speed: 0.1sec/60°",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.558Z"
+      },
+      {
+        "id": "f5b8738b-e7a3-495f-a95d-605965620029",
+        "question": "How does a Continuous Rotation Servo differ from a Positional Rotation Servo?",
+        "answer": "A Continuous Rotation Servo rotates 360° continuously like a DC motor and is controlled by speed and direction, whereas a Positional Rotation Servo rotates 0°–180° and is controlled by angle via PWM.",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.558Z"
+      },
+      {
+        "id": "4be08f22-e27b-4153-972e-99852fd14398",
+        "question": "What are typical applications of a Linear Servo in IoT systems?",
+        "answer": "Smart locks, automated drawers, and medical IoT devices.",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.558Z"
+      },
+      {
+        "id": "be67bd68-39a1-4d51-a755-d71acca0c91e",
+        "question": "What are the characteristics and common uses of a Micro Servo?",
+        "answer": "Small size, lightweight, low torque. Works with ESP32 and Arduino. Used in small IoT prototypes and wearable devices.",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.558Z"
+      },
+      {
+        "id": "be6f6ff2-9ae0-4762-a36f-e1f2bee41588",
+        "question": "According to the summary table, what is the control method and common use for each servo type?",
+        "answer": "Positional: Angle control, used for doors/arms. Continuous: Speed/Direction control, used for robots. Linear: Position control, used for locks. Micro: Angle control, used for small devices.",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.559Z"
+      },
+      {
+        "id": "03d1b7d1-e171-4d45-9da1-52ccb9d79ad8",
+        "question": "Which microcontroller boards are mentioned as compatible with Micro Servos?",
+        "answer": "ESP32 and Arduino.",
+        "source": "Section 4 Servo Motors.pdf",
+        "createdAt": "2026-06-30T19:06:29.559Z"
+      },
+      {
+        "id": "8947fbb8-c440-4119-b691-462ebc9172e7",
+        "question": "What is a servo motor and how does it differ from other motors?",
+        "answer": "A servo motor is a rotary or linear motor that provides precise control of angular or linear position, speed, and acceleration. It typically includes a built-in feedback mechanism (e.g., encoder) that allows the motor's actual position to be compared to the desired position, enabling closed-loop control. Unlike open-loop motors, a servo's speed and position are regulated based on feedback.",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "e788f45c-26e6-4174-bbed-01bf363881d7",
+        "question": "Explain the basic components of a servo motor system.",
+        "answer": "The main components are: (1) the motor (DC, brushless DC, or AC), (2) a position sensor (potentiometer or encoder) for feedback, (3) a control electronics module (servo driver), and (4) the mechanical output (gear train, shaft, or lead screw).",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "79b1eb80-55cd-4cb7-8789-90018d28a3af",
+        "question": "How does PWM control a servo motor?",
+        "answer": "A servo motor receives pulse-width modulated signals, typically a 50 Hz (20 ms period) square wave. The width of the pulse (usually 1 ms to 2 ms) determines the target position: 1 ms = 0°, 1.5 ms = 90°, 2 ms = 180° (or the limits defined by the controller). The servo's internal controller compares this command to the feedback and drives the motor until the error is minimized.",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "d3fa9d6f-e29e-4dcc-9f9f-401ce538e4b1",
+        "question": "What are the common applications of servo motors?",
+        "answer": "Servo motors are used wherever precise positioning is required, such as robotics (joint actuators), CNC machines, 3D printers, camera stabilizers, aerospace flight control surfaces, medical equipment (robotic surgery), and automation equipment like pick‑and‑place robots.",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "6f573a1b-c21c-45c2-8a65-3b88ae7617ad",
+        "question": "Describe the role of gear ratios in servo motors.",
+        "answer": "Gear reduction increases torque and reduces speed at the output shaft. It also improves positioning accuracy because the motor can turn multiple times while the output shaft moves a smaller angle. Typical gear ratios range from 1:5 to 1:200, depending on the application’s torque and speed requirements.",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "30b83e5d-f005-4240-8b07-bf35d9ffc1cf",
+        "question": "What are the main specifications to consider when selecting a servo motor?",
+        "answer": "Key specs include torque rating (continuous and peak), speed (rpm), voltage range, positional accuracy (e.g., ±0.1°), feedback type (analog potentiometer vs digital encoder), size/weight, duty cycle, and environmental ratings (temperature, ingress protection).",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "df30b92b-aab6-42c2-a512-a1646f9b9147",
+        "question": "What are the advantages and disadvantages of using servo motors?",
+        "answer": "Advantages: high precision, fast response, closed‑loop control, ability to hold a position without drift, good torque at low speeds. Disadvantages: higher cost, more complex control electronics, sensitivity to overheating, require careful tuning, and can be larger and heavier than simpler stepper or DC motors for the same torque.",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "87ff1c6f-1d14-4c26-a11a-7576e74284d6",
+        "question": "How can overheating be prevented in a servo motor system?",
+        "answer": "Use proper heat sinking or forced cooling, select a motor with adequate torque margin to avoid excessive current, ensure the power supply voltage is within specifications, monitor motor current and temperature, and provide adequate ventilation or use brushless motors which run cooler. Additionally, avoid continuous high‑load operation beyond the rated duty cycle.",
+        "createdAt": "2026-06-30T19:08:40.734Z"
+      },
+      {
+        "id": "d2fef6a0-f9cd-481b-9e1f-53e8b83aef8f",
+        "question": "What are the two main types of IR sensors described in the content?",
+        "answer": "Break Beam IR Sensor and Reflective IR Sensor.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "8c128851-a587-49f4-bd21-6d3320c0564d",
+        "question": "List the main components of an IR sensor.",
+        "answer": "IR LED (Transmitter) and Phototransistor (Receiver).",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "f744db05-0084-4b64-a0e6-a59c9f58c96b",
+        "question": "What are the operating voltage range and typical current consumption of the IR sensor?",
+        "answer": "Operating voltage: 3.3V–5V; Current consumption: ~20mA.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "3b7acfd5-bd45-44b3-88d1-875781d4eb8c",
+        "question": "What is the detection range and detection angle of the IR sensor?",
+        "answer": "Detection range: 2 cm to 30 cm (adjustable via potentiometer); Detection angle: 35°.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "6074e219-a2b3-421e-ad5a-a24573ba3964",
+        "question": "How does the IR sensor's digital output signal change when an obstacle is detected?",
+        "answer": "The output goes LOW when an obstacle is detected and HIGH when no obstacle is present (or vice‑versa depending on configuration).",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "368ed0f7-1d9c-469e-81a7-1f1bf39776ef",
+        "question": "Describe the four-step working principle of an IR sensor.",
+        "answer": "1) IR LED emits infrared light continuously. 2) Light reflects back if an object is present, otherwise it goes away. 3) Phototransistor detects the reflected IR light. 4) Detection of reflection triggers a change in the digital output signal (HIGH/LOW) indicating object detection.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "3850e34a-c481-4bb2-8aa0-312bea3cf9a0",
+        "question": "How can two IR sensors be used to count people entering and exiting a space?",
+        "answer": "By placing two IR sensors in sequence and monitoring the order in which they are activated, the system determines the direction of movement and increments or decrements a counter accordingly.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "c6599031-b784-4dd8-9c2e-10944b413b97",
+        "question": "Which microcontroller is featured in the IR sensor examples, and what kind of code snippets are provided?",
+        "answer": "The ESP32 is used; both basic and advanced code examples are shown for interfacing the IR sensor with the ESP32.",
+        "source": "Section 6 IR Sensor.pdf",
+        "createdAt": "2026-06-30T19:14:23.813Z"
+      },
+      {
+        "id": "32b0fa23-d4fe-4b17-91e6-581080f389ec",
+        "question": "What is an IR sensor?",
+        "answer": "An IR sensor is a device that detects infrared radiation (heat) emitted by objects or reflected from surfaces, commonly used for proximity sensing, temperature measurement, and remote control applications.",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "6c5782e4-5f9e-4e6f-a72d-1a9512c8cb6d",
+        "question": "How do IR sensors work?",
+        "answer": "IR sensors work by emitting or detecting infrared radiation. Active sensors send out IR light and measure its reflection, while passive sensors detect naturally emitted IR radiation from objects.",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "6ea248c3-63f3-4318-af74-e989d3542013",
+        "question": "What are the two main types of IR sensors?",
+        "answer": "The two main types are active IR sensors (which emit and detect IR light) and passive IR sensors (which only detect IR radiation without emitting it).",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "c20915a1-c144-4bfa-9797-51139de9e707",
+        "question": "What are common applications of IR sensors?",
+        "answer": "Common applications include motion detectors, remote controls, temperature measurement (e.g., thermal imaging), proximity sensors, and obstacle avoidance in robots.",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "555c3fdf-8903-4779-90ab-888d742661cb",
+        "question": "What components are typically found in IR sensors?",
+        "answer": "Key components include an IR LED (for active sensors), a photodiode or phototransistor (to detect IR radiation), and a signal processing circuit.",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "5b9cb095-d8cf-4054-9f65-d1b3da849b74",
+        "question": "What is the typical wavelength range for IR sensors?",
+        "answer": "IR sensors operate in the infrared spectrum, which ranges from 700 nanometers (nm) to 1 millimeter (mm), longer than visible light but shorter than microwaves.",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "9b9d723e-f19d-41f8-abaa-294f57f825e1",
+        "question": "What are the advantages of IR sensors?",
+        "answer": "Advantages include non-contact sensing, fast response times, low power consumption, and ability to work in dark environments (for passive sensors).",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "56f5ce4c-1d90-4528-a548-bab622edffc1",
+        "question": "What are the disadvantages of IR sensors?",
+        "answer": "Disadvantages include sensitivity to ambient light and temperature, limited range, and potential interference from other IR sources like sunlight or flames.",
+        "createdAt": "2026-06-30T19:15:05.587Z"
+      },
+      {
+        "id": "025405f3-7491-4a93-b411-8db0f5a3c926",
+        "question": "What does LCD stand for?",
+        "answer": "Liquid Crystal Display",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "917ace46-73a6-45b1-9add-ffe20a5fe225",
+        "question": "In what year was the first LCD invented?",
+        "answer": "1968",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "9c919ec4-a920-4022-8e8d-2295c9c426ba",
+        "question": "What is the basic working principle of LCDs?",
+        "answer": "Liquid crystals that can rotate polarized light when voltage is applied, controlling pixel illumination",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "0401cfd2-2c1f-4d11-9c9d-55373772e5c6",
+        "question": "What are the main components of an LCD screen?",
+        "answer": "Backlight, polarizing filters, liquid crystal layer, thin-film transistor array, and color filter",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "848d7a70-4d48-450f-8a79-e81c3a77fecc",
+        "question": "What is the difference between TN and IPS LCD panels?",
+        "answer": "TN (Twisted Nematic) has faster response times but narrower viewing angles, while IPS (In-Plane Switching) offers better color accuracy and wider viewing angles",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "6063a3fd-111f-479a-92be-a1b4858b01fa",
+        "question": "Why do LCD screens require a backlight?",
+        "answer": "Liquid crystals do not emit light themselves, so a backlight is needed to illuminate the screen from behind",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "44902fdb-1957-4812-a616-f4d02e782a21",
+        "question": "What are common applications of LCD technology?",
+        "answer": "Televisions, computer monitors, smartphone screens, digital watches, calculators, and automotive displays",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "d570be3c-8676-47d5-909e-7aa2d1d4d51d",
+        "question": "What is a major disadvantage of traditional LCD screens compared to OLED?",
+        "answer": "Lower contrast ratios due to backlight bleeding and inability to achieve true black levels",
+        "createdAt": "2026-06-30T19:33:18.382Z"
+      },
+      {
+        "id": "b42b8158-80fa-4f57-a5a3-863e38bf9f6d",
+        "question": "What are the main types of screens used in IoT systems?",
+        "answer": "LCD (Liquid Crystal Display), OLED (Organic LED), and TFT Touch Screens.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.052Z"
+      },
+      {
+        "id": "5fd8c683-423c-476b-976d-5cd15ae31f36",
+        "question": "What does I2C stand for and what is its primary purpose?",
+        "answer": "I2C stands for Inter-Integrated Circuit. It was invented to reduce wiring clutter by using only two wires (SDA and SCL) for communication.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.052Z"
+      },
+      {
+        "id": "e63a49db-4a01-44c2-ac56-b204dcc20456",
+        "question": "Which pins are used for I2C on ESP32 and Arduino UNO?",
+        "answer": "ESP32 uses GPIO 21 and 22, while Arduino UNO uses A4 and A5.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.052Z"
+      },
+      {
+        "id": "fd254de4-f606-4a29-9d4f-a3219f475a9a",
+        "question": "What is the range of possible I2C addresses for an LCD 16x2 with a solder jumper?",
+        "answer": "The address range is from 0x20 to 0x27.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.052Z"
+      },
+      {
+        "id": "4b11a7b4-9b1a-48e6-89e6-29463a06828c",
+        "question": "How do you set the I2C address of an LCD 16x2?",
+        "answer": "By shorting solder jumpers on the address input pins. Shorting one jumper sets a specific address, while shorting all three sets it to 0x20.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.052Z"
+      },
+      {
+        "id": "55d23eb0-8f9e-428c-8b16-5b6cbdeba060",
+        "question": "What steps are required to install the LiquidCrystal I2C library?",
+        "answer": "1. Search for 'liquidcrystal' in Arduino IDE. 2. Find and install the 'LiquidCrystal I2C library' by Frank de Brabander from the Arduino Library Manager.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.052Z"
+      },
+      {
+        "id": "9a32365c-e869-4e38-baab-7a049bd2d1c8",
+        "question": "What is the purpose of the SDA and SCL wires in I2C communication?",
+        "answer": "SDA (Serial Data) carries data or commands between devices, and SCL (Serial Clock) synchronizes data transfer speed.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.052Z"
+      },
+      {
+        "id": "19f6ed6f-b698-418f-9d0a-e0372196698b",
+        "question": "What is a basic example of code to display 'Hello World' on an LCD 16x2 with I2C?",
+        "answer": "Use the LiquidCrystal_I2C library and call the begin() method with the correct I2C address, then use lcd.print() to display text.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-06-30T19:33:34.053Z"
+      },
+      {
+        "id": "8bee9fad-e5f7-46aa-bc37-d9cad62eca9c",
+        "question": "What are the three main types of screens used in IoT systems?",
+        "answer": "LCD (Liquid Crystal Display), OLED (Organic LED), and TFT Touch Screens.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      },
+      {
+        "id": "bf8c9841-765d-4140-adb9-7bbe4c6a6cfb",
+        "question": "What color options are available for the LCD 16x2 I2C module?",
+        "answer": "Green and Blue.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      },
+      {
+        "id": "faafcbf3-f90d-487c-8784-4462f868004e",
+        "question": "What does I2C stand for and why was it invented?",
+        "answer": "I2C stands for Inter‑Integrated Circuit and was invented by Philips to reduce wiring clutter in electronic devices.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      },
+      {
+        "id": "5068d125-569a-4859-95f4-e8c929b96163",
+        "question": "What are the two bus paths in I2C and what is the function of each?",
+        "answer": "SDA (Serial Data) carries the actual data, and SCL (Serial Clock) provides clock pulses to synchronize data transfer between devices.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      },
+      {
+        "id": "2675853d-c629-4534-ba71-67c6cfef616c",
+        "question": "Which pins on an Arduino UNO and ESP32 support the I2C protocol?",
+        "answer": "Arduino UNO: A4 (SDA) and A5 (SCL). ESP32: GPIO 21 (SDA) and GPIO 22 (SCL).",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      },
+      {
+        "id": "67e02199-20af-49e7-b4e4-fab36fc02b43",
+        "question": "How can you change the I2C address of an LCD 16x2 module?",
+        "answer": "Short one or more of the address solder jumpers to pull the address pins low; the address range is 0x20 to 0x27.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      },
+      {
+        "id": "5a297177-a91a-4f1f-a9a7-fbdc5cebbc2b",
+        "question": "How do you install the LiquidCrystal I2C library in the Arduino IDE?",
+        "answer": "Open the library manager, search for \"liquidcrystal\", select the \"LiquidCrystal I2C library\" by Frank de Brabander, and click Install.",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      },
+      {
+        "id": "d44fe3bd-50e2-4189-9e18-50f467367561",
+        "question": "What is a minimal example to display \"Hello World!\" on the LCD?",
+        "answer": "cpp\n#include <LiquidCrystal_I2C.h>\nLiquidCrystal_I2C lcd(0x27, 16, 2);\nvoid setup(){ lcd.begin(); lcd.print(\"Hello World!\"); }\nvoid loop(){ }\n",
+        "source": "Section 3 LCD (Liquid Crystal Display).pdf",
+        "createdAt": "2026-07-01T11:28:35.823Z"
+      }
+    ]
+  },
+  "quizResults": {},
+  "studyHours": {},
+  "messages": {
+    "ae10e876-af07-4a06-b647-e288a14844c2": [
+      {
+        "role": "user",
+        "text": "explain pir sensor",
+        "timestamp": "2026-06-30T19:13:31.729Z"
+      },
+      {
+        "role": "ai",
+        "text": "**Understanding Pir Sensors**  \nPir sensors detect orthphotographic light patterns to measure surface properties.  \n\n• They analyze pixel intensity variations under specific lighting.  \n• Used in AR/VR for accurate object placement.  \n• Essential for quality control in manufacturing.  \n• Helpful in environmental monitoring and safety checks.  \n\nKeep learning—your curiosity drives progress! 🚀 What else can you explore?",
+        "timestamp": "2026-06-30T19:13:31.734Z"
+      },
+      {
+        "role": "user",
+        "text": "Here is a description of a whiteboard diagram I drew: A whiteboard sketch with 0 freehand strokes, 1 shapes, 1 arrows, and these text labels: none. Based on this, give a short interpretation of what kind of diagram/structure this might represent and one suggestion to make it clearer.",
+        "timestamp": "2026-07-01T11:46:30.578Z"
+      },
+      {
+        "role": "ai",
+        "text": "Hello **Malika Ihab**! It is wonderful to work with you today. \n\nDon't worry if your initial sketch seems minimal; every great concept starts with a simple foundation. Let's analyze what you have so far!\n\n**Interpretation of the Diagram**\n\nBased on your description—one single shape and one arrow—your diagram currently represents a **Fundamental Relationship** or a **Directional Process**. Since there are no text labels, it is essentially a mathematical or logical \"skeleton.\"\n\nHere are a few things it could represent:\n• **A Mapping:** The arrow indicates that the single shape is being transformed into something else, or that information is moving from one point to another.\n• **A Cause and Effect:** The shape represents a \"Trigger,\" and the arrow represents the \"Action\" or \"Result.\"\n• **A Flow of Energy/Data:** The shape is a source, and the arrow shows the direction of the flow.\n\n**My Suggestion for Improvement**\n\nTo turn this from a simple sketch into an informative educational tool, I suggest adding **Descriptive Labels**.\n\n• **The \"What\" and \"Where\":** Without text, a viewer won't know what the shape represents or where the arrow is leading. \n• **Example:** If you are studying biology, place the word *\"Cell\"* inside the shape and *\"Nutrients\"* next to the arrow. If you are studying math, label the shape as *\"Variable A\"* and the arrow as *\"Function f(x).\"*\n\n**Keep going, Malika!** Even the most complex engineering blueprints start with simple shapes and lines. You are building the structure; now you just need to add the details! \n\nDo you have a specific subject in mind that you are trying to visualize? I can help you label it!",
+        "timestamp": "2026-07-01T11:46:30.581Z"
+      }
+    ]
+  },
+  "groups": [],
+  "leaderboard": []
+}
